@@ -47,7 +47,7 @@ ls ~/data/Libri2Mix/wav16k/min/train-100/mix_clean/ | wc -l
 ### Bước 2 — Cài môi trường (chạy 1 lần)
 
 ```bash
-cd ~/mossformer2-train
+cd ~/MossFormer2
 bash setup.sh
 ```
 
